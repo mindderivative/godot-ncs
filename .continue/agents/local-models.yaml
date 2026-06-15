@@ -1,0 +1,55 @@
+name: Local Models
+version: 1.0.0
+schema: v1
+
+models:
+  - name: Qwen 2.5 Coder 1.5b
+    provider: ollama
+    model: qwen2.5-coder:1.5b-instruct-q5_K_M
+    apiBase: http://192.168.4.65:11434
+    roles:
+      - autocomplete
+    
+  - name: Qwen 2.5 Coder 7b
+    provider: ollama
+    model: qwen2.5-coder:7b-instruct-q4_K_M
+    apiBase: http://192.168.4.65:11434
+    roles:
+      - autocomplete
+      - chat
+      - edit
+      - apply
+  
+  - name: Qwen 2.5 Coder 14b
+    provider: ollama
+    model: qwen2.5-coder:14b-instruct-q5_K_M
+    apiBase: http://192.168.4.65:11434
+    roles:
+      - chat
+      - edit
+      - apply
+
+  - name: Qwen 3 Embed
+    provider: ollama
+    model: qwen3-embedding:latest
+    apiBase: http://192.168.4.65:11434
+    roles:
+      - embed
+
+  - name: Qwen 3.5 9b
+    provider: ollama
+    model: qwen3.5:latest
+    apiBase: http://192.168.4.65:11434
+    roles:
+      - chat
+      - edit
+      - apply
+  
+
+
+# MCP Servers that Continue can access
+# https://docs.continue.dev/customization/mcp-tools
+mcpServers:
+  - name: godot-mcp
+    transport: sse
+    url: http://192.168.4.202:8000/mcp
