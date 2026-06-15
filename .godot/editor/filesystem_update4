@@ -1,0 +1,14 @@
+res://default_bus_layout.tres
+res://setup-builder.gd
+res://src/core/main_game/GameRoot.tscn
+res://autoloads/constants.tscn
+res://test/2d_drop_shadow.gdshader
+res://test/sun.gdshader
+res://test/procedural_lines.gdshader
+res://test/grid_fade.gdshader
+res://test/fade_hex_grid.gdshader
+res://NCS/data/dashed_circle_component_data.gd
+res://test/enemy_001.tscn
+res://test/2d_test_scene.tscn
+res://test/grid_tileset.tres
+res://test/player.tscn
